@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { GraduationCap, Shield, Sparkles, FileQuestion, CreditCard, UserCog, ChevronRight, Search, Bell, FileText } from "lucide-react";
+import { GraduationCap, Shield, Sparkles, FileQuestion, CreditCard, UserCog, ChevronRight, FileText } from "lucide-react";
 import AfterschoolContract from "./AfterschoolContract";
 import InformationChangeContract from "./InformationChangeContract";
 import TrialContract from "./TrialContract";
@@ -18,7 +18,7 @@ const contracts = [
   },
   {
     id: 2,
-    title: "TKD",
+    title: "Dynamic Taekwondo",
     icon: Shield,
     count: 0,
     color: "#30a852",
@@ -38,7 +38,7 @@ const contracts = [
     id: 6,
     title: "Information change",
     icon: UserCog,
-    count: 2,
+    count: 0,
     color: "#6e6e73",
     bg: "#ebebef",
     href: "#",
@@ -56,7 +56,7 @@ const contracts = [
     id: 5,
     title: "Payment change",
     icon: CreditCard,
-    count: 5,
+    count: 0,
     color: "#ff3b30",
     bg: "#ffecea",
     href: "#",
@@ -87,15 +87,8 @@ export default function App() {
             <span className="text-sm font-semibold text-foreground tracking-tight">Applicatoin portal</span>
           </div>
           <div className="flex items-center gap-2">
-            <button className="w-8 h-8 rounded-full flex items-center justify-center text-muted-foreground hover:bg-muted transition-colors duration-150">
-              <Search size={16} />
-            </button>
-            <button className="w-8 h-8 rounded-full flex items-center justify-center text-muted-foreground hover:bg-muted transition-colors duration-150 relative">
-              <Bell size={16} />
-              <span className="absolute top-1.5 right-1.5 w-1.5 h-1.5 rounded-full bg-primary" />
-            </button>
             <div className="w-7 h-7 rounded-full bg-primary text-white text-xs font-semibold flex items-center justify-center ml-1">
-              Dynamic School
+              DA
             </div>
           </div>
         </div>
@@ -104,13 +97,9 @@ export default function App() {
       <main className="max-w-5xl mx-auto px-6 py-12">
         {/* Header */}
         <header className="mb-10">
-          <p className="text-xs font-medium text-primary uppercase tracking-widest mb-2">Contract Hub</p>
           <h1 className="text-4xl font-bold text-foreground tracking-tight leading-tight mb-2">
             Dynamic From Hub
           </h1>
-          <p className="text-base text-muted-foreground font-normal">
-            Pleaes click link.
-          </p>
         </header>
 
         {/* Contract Links Grid */}
